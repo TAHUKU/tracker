@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Phone Number Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📱 Phone Number Tracker</h1>
+
+    <form class="form">
+        <input 
+            type="text" 
+            name="number" 
+            id="phoneInput"
+            placeholder="+628xxxxxxx"
+            required
+        >
+        <small id="inputMsg"></small>
+        
+        <button type="submit" id="submitBtn">
+            <span id="btnText">Track</span>
+            <span class="spinner" id="spinner"></span>
+        </button>
+    </form>
+
+    <!-- HASIL DARI AJAX -->
+    <div class="result"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/loading.js') }}"></script>
+<script src="{{ url_for('static', filename='js/tracker.js') }}"></script>
+
+</body>
+</html>
