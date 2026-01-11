@@ -22,6 +22,9 @@ def track():
     result = controller.track(number)
     return jsonify(result)
 
-if __name__ == "__main__":
+# WAJIB agar Gunicorn bisa baca
+if __name__ != "__main__":
     init_db()
-    app.run(debug=True, port=0)
+
+if __name__ == "__main__":
+    app.run()
